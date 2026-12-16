@@ -1,0 +1,32 @@
+.principal {
+  height: 100vh;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.conteudo {
+  padding: var(--space-48) var(--space-56) var(--space-96);
+}
+
+.formulario {
+  max-width: var(--content-max);
+}
+
+.lista {
+  max-width: var(--content-max-wide);
+}
+
+.comLateral {
+  display: grid;
+  height: 100vh;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.previa {
+  grid-template-columns: minmax(0, 1fr) var(--preview-width);
+}
+
+.detalhe {
+  grid-template-columns: minmax(0, 1fr) var(--detail-width);
+}

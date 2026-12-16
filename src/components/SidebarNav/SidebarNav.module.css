@@ -1,0 +1,144 @@
+.barra {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  overflow-y: auto;
+  padding: var(--space-32) 0;
+  border-right: 1px solid var(--line);
+}
+
+.topo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-48);
+}
+
+.identidade,
+.rodape {
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--space-28);
+}
+
+.identidade {
+  gap: var(--space-8);
+}
+
+.rodape {
+  gap: var(--space-20);
+}
+
+.instituicao {
+  font: var(--type-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.nome {
+  font: var(--type-item-title);
+  text-transform: uppercase;
+}
+
+.area {
+  font: var(--type-small);
+  color: var(--text-secondary);
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: var(--target-min);
+  padding: 0 var(--space-28);
+  font: var(--type-body);
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color var(--dur-state);
+}
+
+.item:hover,
+.atual {
+  color: var(--ink);
+}
+
+.atual::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: var(--space-10);
+  bottom: var(--space-10);
+  width: 2px;
+  background: var(--accent);
+}
+
+.contagem {
+  font: var(--type-caption);
+  color: var(--text-muted);
+}
+
+.oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-top: var(--space-20);
+  border-top: 1px solid var(--line);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font: var(--type-small);
+}
+
+.status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-dot);
+  background: currentColor;
+}
+
+.offline {
+  color: var(--accent);
+}
+
+.detalhe {
+  font: var(--type-caption);
+  color: var(--text-muted);
+}
+
+.usuario {
+  display: flex;
+  justify-content: space-between;
+  font: var(--type-small);
+  color: var(--text-secondary);
+}
+
+.sair {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+}
+
+.sair:hover {
+  color: var(--ink);
+}

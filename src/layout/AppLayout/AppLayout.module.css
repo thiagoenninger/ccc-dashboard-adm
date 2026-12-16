@@ -1,0 +1,31 @@
+.app {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  height: 100vh;
+  min-width: var(--min-width);
+  background: var(--surface-base);
+}
+
+.pagina {
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.pagina:focus {
+  outline: none;
+}
+
+.pular {
+  position: absolute;
+  left: var(--space-16);
+  top: -100px;
+  z-index: 10;
+  padding: var(--space-12) var(--space-16);
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.pular:focus {
+  top: var(--space-16);
+}
