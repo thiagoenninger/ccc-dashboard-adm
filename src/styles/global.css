@@ -1,0 +1,36 @@
+html {
+  background: var(--surface-base);
+}
+
+body {
+  background: var(--surface-base);
+  color: var(--ink);
+  font: var(--type-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-ink);
+}
+
+/* Barras de rolagem finas, como no protótipo. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+/* Datas, horas e contadores alinhados (DS: "Datas e horas com tabular-nums"). */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

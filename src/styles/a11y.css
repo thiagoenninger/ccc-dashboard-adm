@@ -1,0 +1,17 @@
+/* Correções de acessibilidade aprovadas (PA-36). Não alteram tokens.css.
+   Detalhes e contrastes em docs/ACESSIBILIDADE_AJUSTES.md. */
+:root {
+  /* Limite de campos e do SegmentedControl: 4,9:1 sobre surface-base (WCAG 1.4.11). O login já usa. */
+  --field-line: var(--text-muted);
+  /* Texto sobre fundos tingidos (surface-panel e surface-sunken): ≥ 4,5:1 (WCAG 1.4.3). */
+  --text-muted-on-tint: #6b675f;
+  --accent-on-tint: #aa4b13;
+  /* Foco por teclado em todos os elementos (WCAG 2.4.7), igual ao da tela de login. */
+  --focus-ring: 2px solid var(--ink);
+  --focus-offset: 3px;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
