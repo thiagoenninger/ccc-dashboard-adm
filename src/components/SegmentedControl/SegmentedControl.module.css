@@ -1,0 +1,44 @@
+.grupoExterno {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.rotulo {
+  font: var(--type-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.grupo {
+  display: inline-flex;
+  align-self: flex-start;
+  border: 1px solid var(--field-line);
+}
+
+.opcao {
+  min-height: 40px;
+  padding: 0 var(--space-20);
+  border: 0;
+  background: transparent;
+  font: var(--type-small);
+  color: var(--ink-soft);
+  transition:
+    background var(--dur-state),
+    color var(--dur-state);
+}
+
+.opcao:hover:not([aria-pressed="true"]) {
+  color: var(--ink);
+}
+
+.opcao[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.opcao:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

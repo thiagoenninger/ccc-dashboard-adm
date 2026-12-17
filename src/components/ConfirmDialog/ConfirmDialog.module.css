@@ -1,0 +1,31 @@
+.dialogo {
+  width: min(480px, 90vw);
+  padding: var(--space-32);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-none);
+  background: var(--surface-base);
+  color: var(--ink);
+}
+
+.dialogo::backdrop {
+  background: rgba(21, 21, 20, 0.35);
+}
+
+.titulo {
+  font: var(--type-section-title);
+  text-transform: uppercase;
+}
+
+.mensagem {
+  margin-top: var(--space-16);
+  font: var(--type-body);
+  color: var(--text-secondary);
+}
+
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-28);
+  margin-top: var(--space-32);
+}

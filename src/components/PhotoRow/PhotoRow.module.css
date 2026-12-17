@@ -1,0 +1,108 @@
+.linha {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px 56px 72px minmax(0, 1fr) auto;
+  gap: var(--space-20);
+  align-items: center;
+  padding: var(--space-12) var(--space-16) var(--space-12) var(--space-12);
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  transition: background var(--dur-state);
+}
+
+.linha:hover {
+  background: var(--surface-hover);
+}
+
+.selecionada,
+.selecionada:hover {
+  background: var(--surface-sunken);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.numero {
+  font: var(--type-caption);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ano {
+  font: var(--type-small);
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fundos tingidos: cores com contraste ≥ 4,5:1 (a11y.css). */
+.linha:hover .ano,
+.selecionada .ano {
+  color: var(--accent-on-tint);
+}
+
+.textos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.titulo {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--type-list-title);
+  color: var(--ink);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.credito {
+  font: var(--type-caption);
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.linha:hover .credito,
+.selecionada .credito,
+.linha:hover .numero,
+.selecionada .numero {
+  color: var(--text-muted-on-tint);
+}
+
+.acoes {
+  display: flex;
+  gap: var(--space-16);
+  font: var(--type-small);
+}
+
+.seta,
+.remover {
+  min-height: var(--target-compact);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-muted-on-tint);
+  transition: color var(--dur-state);
+}
+
+.seta {
+  min-width: 24px;
+}
+
+.seta:hover:not(:disabled),
+.remover:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+.seta:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.remover:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

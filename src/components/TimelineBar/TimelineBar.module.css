@@ -1,0 +1,30 @@
+.barra {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 var(--space-10);
+  border: 1px solid var(--ink);
+  font: var(--type-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.em-cartaz {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.agendada {
+  background: var(--surface-sunken);
+  color: var(--ink);
+}
+
+.rascunho {
+  background: var(--surface-base);
+  color: var(--ink);
+}

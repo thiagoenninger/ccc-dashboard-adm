@@ -1,0 +1,61 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 80px;
+  background: var(--surface-sunken);
+  font: var(--type-caption);
+  letter-spacing: 0.1em;
+  color: var(--text-muted-on-tint);
+}
+
+.comLogo {
+  background: var(--media-base);
+}
+
+.imagem {
+  max-width: 130px;
+  max-height: 52px;
+  object-fit: contain;
+}
+
+.acoes {
+  display: flex;
+  justify-content: space-between;
+}
+
+.remover {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--type-caption);
+  color: var(--text-muted);
+}
+
+.remover:hover {
+  color: var(--ink);
+}
+
+.adicionar {
+  width: 160px;
+  height: 80px;
+  border: 1px dashed var(--line);
+  background: none;
+  font: var(--type-small);
+  color: var(--text-secondary);
+  transition:
+    color var(--dur-state),
+    border-color var(--dur-state);
+}
+
+.adicionar:hover {
+  color: var(--ink);
+  border-color: var(--text-muted);
+}

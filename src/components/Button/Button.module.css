@@ -1,0 +1,27 @@
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--control-height);
+  padding: 0 var(--space-24);
+  border: 0;
+  border-radius: var(--radius-none);
+  background: var(--ink);
+  color: var(--on-ink);
+  font: var(--type-button);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    transform var(--dur-press),
+    opacity var(--dur-press);
+}
+
+.botao:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.botao:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

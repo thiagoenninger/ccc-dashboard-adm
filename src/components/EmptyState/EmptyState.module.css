@@ -1,0 +1,5 @@
+.vazio {
+  padding: var(--space-24) 0;
+  font: var(--type-body);
+  color: var(--text-secondary);
+}

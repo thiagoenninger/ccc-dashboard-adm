@@ -1,0 +1,32 @@
+.status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font: var(--type-small);
+  white-space: nowrap;
+}
+
+.status::before {
+  content: "";
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-dot);
+  background: currentColor;
+}
+
+.ink {
+  color: var(--ink);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.warn {
+  color: var(--accent);
+}
+
+.soft {
+  color: var(--ink-soft);
+}

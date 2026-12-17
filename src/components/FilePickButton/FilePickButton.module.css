@@ -1,0 +1,63 @@
+.rotulo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.rotulo:focus-within {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.entrada {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.botao {
+  height: var(--control-height);
+  padding: 0 var(--space-24);
+  background: var(--ink);
+  color: var(--on-ink);
+  font: var(--type-button);
+  letter-spacing: 0.02em;
+  transition: transform var(--dur-press);
+}
+
+.botao:active {
+  transform: scale(0.97);
+}
+
+.acao,
+.acaoPrincipal {
+  min-height: var(--target-compact);
+  font: var(--type-small);
+  color: var(--text-secondary);
+}
+
+.acaoPrincipal {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mini {
+  font: var(--type-caption);
+  color: var(--text-muted);
+}
+
+.acao:hover,
+.mini:hover {
+  color: var(--ink);
+}
+
+.desabilitado {
+  opacity: 0.35;
+  cursor: default;
+}

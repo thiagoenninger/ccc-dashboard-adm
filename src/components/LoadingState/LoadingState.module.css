@@ -1,0 +1,5 @@
+.carregando {
+  padding: var(--space-48) var(--space-56);
+  font: var(--type-body);
+  color: var(--text-secondary);
+}

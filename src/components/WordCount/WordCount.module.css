@@ -1,0 +1,10 @@
+.contador {
+  font: var(--type-caption);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.fora {
+  color: var(--accent);
+}

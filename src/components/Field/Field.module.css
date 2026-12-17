@@ -1,0 +1,93 @@
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-16);
+}
+
+.oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.rotulo {
+  font: var(--type-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.controle {
+  width: 100%;
+  padding: var(--space-10) 0;
+  border: 0;
+  border-bottom: 1px solid var(--field-line);
+  border-radius: var(--radius-none);
+  background: transparent;
+  color: var(--ink);
+  font: var(--type-input);
+  outline: none;
+  resize: none;
+  transition: border-color var(--dur-state);
+}
+
+.controle:focus,
+.controle:focus-visible {
+  border-bottom-color: var(--ink);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+textarea.controle {
+  resize: vertical;
+}
+
+.padrao {
+  font: var(--type-input);
+}
+
+.lead {
+  font: var(--type-lead-input);
+  letter-spacing: -0.01em;
+}
+
+.longo {
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
+.inline {
+  padding: var(--space-6) 0;
+  border-bottom-color: transparent;
+  font: var(--type-caption);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.inline:hover {
+  border-bottom-color: var(--field-line);
+}
+
+.invalido {
+  border-bottom-color: var(--accent);
+}
+
+.ajuda {
+  font: var(--type-caption);
+  color: var(--text-muted);
+}
+
+.erro {
+  font: var(--type-caption);
+  color: var(--accent);
+}

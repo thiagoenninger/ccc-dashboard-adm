@@ -1,0 +1,34 @@
+.area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-10);
+  min-height: 72px;
+  border: 1px dashed var(--line);
+  font: var(--type-body);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition:
+    color var(--dur-state),
+    border-color var(--dur-state);
+}
+
+.area:hover,
+.sobre {
+  color: var(--ink);
+  border-color: var(--text-muted);
+}
+
+.area:focus-within {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.entrada {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}

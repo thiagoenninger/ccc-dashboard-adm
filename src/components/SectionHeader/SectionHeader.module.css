@@ -1,0 +1,21 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-24);
+}
+
+.fio {
+  padding-bottom: var(--space-16);
+  border-bottom: 1px solid var(--line);
+}
+
+.titulo {
+  font: var(--type-section-title);
+  text-transform: uppercase;
+}
+
+.lado {
+  font: var(--type-caption);
+  color: var(--text-muted);
+}

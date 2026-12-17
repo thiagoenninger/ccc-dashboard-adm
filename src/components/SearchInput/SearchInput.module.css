@@ -1,0 +1,20 @@
+.busca {
+  width: 300px;
+  padding: var(--space-10) 0;
+  border: 0;
+  border-bottom: 1px solid var(--field-line);
+  border-radius: var(--radius-none);
+  background: transparent;
+  font: var(--type-body);
+  color: var(--ink);
+  outline: none;
+}
+
+.busca::placeholder {
+  color: var(--text-muted);
+}
+
+.busca:focus {
+  border-bottom-color: var(--ink);
+  box-shadow: 0 1px 0 var(--ink);
+}

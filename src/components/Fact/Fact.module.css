@@ -1,0 +1,28 @@
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-28) var(--space-32);
+  margin: 0;
+}
+
+.fato {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-width: 0;
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--line);
+}
+
+.rotulo {
+  font: var(--type-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.valor {
+  margin: 0;
+  font: var(--type-body);
+  font-variant-numeric: tabular-nums;
+}

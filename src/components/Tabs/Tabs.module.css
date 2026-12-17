@@ -1,0 +1,48 @@
+.abas {
+  display: flex;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.normal {
+  gap: var(--space-32);
+}
+
+.largo {
+  gap: var(--space-40);
+}
+
+.aba {
+  display: flex;
+  gap: var(--space-8);
+  align-items: baseline;
+  padding: 0 0 var(--space-16);
+  margin-bottom: -1px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  font: var(--type-body);
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--dur-state);
+}
+
+.aba:hover,
+.ativa {
+  color: var(--ink);
+}
+
+.ativa {
+  border-bottom-color: var(--ink);
+}
+
+.numero {
+  font: var(--type-label);
+  color: var(--text-muted);
+}
+
+.contagem {
+  font: var(--type-caption);
+  color: var(--text-muted);
+}

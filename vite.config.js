@@ -6,6 +6,7 @@ export default defineConfig({
   server: { port: 5174, strictPort: true },
   preview: { port: 4174, strictPort: true },
   test: {
+    maxWorkers: 2,
     environment: "jsdom",
     setupFiles: ["./src/test/setup.js"],
     css: { modules: { classNameStrategy: "non-scoped" } },

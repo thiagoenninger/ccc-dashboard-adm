@@ -1,4 +1,5 @@
 import { Navigate } from "react-router";
+import { FolhaComponentes } from "./dev/FolhaComponentes";
 import { FolhaTokens } from "./dev/FolhaTokens";
 import { AppLayout } from "./layout/AppLayout/AppLayout";
 import { ArchivePage } from "./pages/Archive/ArchivePage";
@@ -8,7 +9,7 @@ import { LoginPage } from "./pages/Login/LoginPage";
 import { RecoverPasswordPage } from "./pages/Login/RecoverPasswordPage";
 import { MediaPage } from "./pages/Media/MediaPage";
 import { NotFound } from "./pages/NotFound/NotFound";
-import { RouteError } from "./pages/NotFound/RouterError";
+import { RouteError } from "./pages/NotFound/RouteError";
 import { PanelsPage } from "./pages/Panels/PanelsPage";
 import { ScheduledPage } from "./pages/Scheduled/ScheduledPage";
 import { RequireAuth } from "./session/RequireAuth";
@@ -20,6 +21,11 @@ const rotasDev = import.meta.env.DEV
         path: "dev/tokens",
         element: <FolhaTokens />,
         handle: { titulo: "Tokens" },
+      },
+      {
+        path: "dev/componentes",
+        element: <FolhaComponentes />,
+        handle: { titulo: "Componentes" },
       },
     ]
   : [];
