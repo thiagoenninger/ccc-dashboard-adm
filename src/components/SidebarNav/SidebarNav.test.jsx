@@ -29,6 +29,14 @@ describe("SidebarNav", () => {
     );
   });
 
+  it("secaoAtiva marca a seção mesmo fora da rota dela", () => {
+    montar({ secaoAtiva: "/em-cartaz" }, "/exposicoes/x/identificacao");
+    expect(screen.getByRole("link", { name: /Em cartaz/ })).toHaveAttribute(
+      "aria-current",
+      "true",
+    );
+  });
+
   it("anuncia a contagem com a unidade certa", () => {
     montar({ contagens: { arquivo: 8, emCartaz: 1 } });
     expect(

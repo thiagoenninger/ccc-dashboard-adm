@@ -1,3 +1,4 @@
+import { useMatch } from "react-router";
 import { useExhibitions } from "../data/hooks/useExhibitions";
 import { useMedia } from "../data/hooks/useMedia";
 import { usePanels } from "../data/hooks/usePanels";
@@ -5,8 +6,11 @@ import { formatHora } from "../domain/format";
 import { useSession } from "../session/useSession";
 import { AppLayout } from "./AppLayout/AppLayout";
 
+/** Liga os dados (contagens, painel principal, usuário) à estrutura das telas internas. */
 export function AppShell() {
-  const { emCartaz, programadas, encerradas, carregando } = useExhibitions();
+  const { todas, emCartaz, programadas, encerradas, carregando } =
+    useExhibitions();
+  const noEditor = useMatch("/exposicoes/:id/*");
   const { midias, carregando: carregandoMidia } = useMedia();
   const { paineis, principal } = usePanels();
   const { usuario, sair } = useSession();
@@ -21,6 +25,7 @@ export function AppShell() {
           biblioteca: midias.length,
           paineis: paineis.length,
         };
+
   const painel = principal && {
     rotulo: `Painel · ${principal.name.split(" · ")[0]}`,
     online: principal.online,
@@ -33,6 +38,16 @@ export function AppShell() {
         : "Nunca conectado",
   };
 
+  // O editor pertence à seção da exposição: em cartaz, programadas ou arquivo.
+  const statusNoEditor =
+    noEditor && todas.find((e) => e.id === noEditor.params.id)?.status;
+  const secaoAtiva = {
+    "em-cartaz": "/em-cartaz",
+    agendada: "/programadas",
+    rascunho: "/programadas",
+    encerrada: "/arquivo",
+  }[statusNoEditor];
+
   return (
     <AppLayout
       barra={{
@@ -40,6 +55,7 @@ export function AppShell() {
         painel,
         usuario: usuario && { nome: usuario.name },
         onSair: sair,
+        secaoAtiva,
       }}
     />
   );

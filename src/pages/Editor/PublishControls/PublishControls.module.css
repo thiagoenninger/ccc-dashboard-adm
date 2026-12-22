@@ -1,0 +1,6 @@
+.controles {
+  display: flex;
+  align-items: center;
+  gap: var(--space-28);
+  flex-shrink: 0;
+}
