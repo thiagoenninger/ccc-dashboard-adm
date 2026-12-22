@@ -9,6 +9,7 @@ import { PageLayout } from "../../layout/PageLayout/PageLayout";
 import { ABAS, caminhoDaAba } from "./abas";
 import { EditorHeader } from "./EditorHeader/EditorHeader";
 import { IdentificationTab } from "./IdentificationTab/IdentificationTab";
+import { SynopsisTab } from "./SynopsisTab/SynopsisTab";
 import { PublishControls } from "./PublishControls/PublishControls";
 import { useExhibitionDraft } from "./useExhibitionDraft";
 import styles from "./EditorPage.module.css";
@@ -77,7 +78,10 @@ function Editor({ id, aba }) {
         {aba === "identificacao" && (
           <IdentificationTab draft={draft} set={set} issues={issues} />
         )}
-        {aba !== "identificacao" && (
+        {aba === "sinopse" && (
+          <SynopsisTab draft={draft} set={set} issues={issues} />
+        )}
+        {(aba === "galeria" || aba === "rodape") && (
           <EmptyState>
             Esta parte do editor chega nas próximas etapas.
           </EmptyState>

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Field } from "../../../components/Field/Field";
 import { formatDataBR, parseDataBR } from "../../../domain/dates";
 import { MAX_LINHAS, paraLinhas, paraTexto } from "../../../domain/titleLines";
+import { useErrosDaAba } from "../useErrosDaAba";
 import styles from "./IdentificationTab.module.css";
 
 const mesmasLinhas = (a, b) => a.join("\n") === b.join("\n");
@@ -93,6 +94,11 @@ function CampoData({ rotulo, valor, erro, onChange, onBlur }) {
   );
 }
 
+/**
+ * Aba Identificação (tela 01): títulos, subtítulo, curadoria, datas e sala.
+ * As fotografias de abertura entram na Etapa D10.
+ * @param {{ draft: object, set: (campo: string, valor: unknown) => void, issues: { errors: object[] }, mostrarErros?: boolean, children?: import('react').ReactNode }} props
+ */
 export function IdentificationTab({
   draft,
   set,
@@ -100,15 +106,11 @@ export function IdentificationTab({
   mostrarErros = false,
   children,
 }) {
-  const [tocados, setTocados] = useState(() => new Set());
-  const tocar = (campo) => () =>
-    setTocados((t) => (t.has(campo) ? t : new Set(t).add(campo)));
-  const erroDe = (campo) =>
-    mostrarErros || tocados.has(campo)
-      ? issues.errors.find(
-          (e) => e.aba === "identificacao" && e.campo === campo,
-        )?.mensagem
-      : undefined;
+  const { erroDe, tocar } = useErrosDaAba(
+    issues,
+    "identificacao",
+    mostrarErros,
+  );
 
   const texto = (campo, rotulo) => (
     <Field rotulo={rotulo} erro={erroDe(campo)}>

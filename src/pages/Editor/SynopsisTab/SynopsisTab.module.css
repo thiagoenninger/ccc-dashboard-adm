@@ -1,0 +1,9 @@
+.aba {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-40);
+}
+
+.rotuloSecao {
+  max-width: 360px;
+}

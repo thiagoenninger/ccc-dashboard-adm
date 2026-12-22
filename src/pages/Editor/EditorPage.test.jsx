@@ -94,4 +94,18 @@ describe("EditorPage", () => {
       "Outro título",
     );
   });
+
+  it("a aba Sinopse edita a frase de abertura com contador", async () => {
+    renderApp(`/exposicoes/${ID}/sinopse`);
+    const frase = await screen.findByLabelText("Frase de abertura");
+    expect(frase).toHaveValue(
+      "Setenta anos de imagens contam como uma cidade se formou entre a Serra do Mar, os manguezais e o maior polo industrial do país.",
+    );
+    await userEvent.clear(frase);
+    await userEvent.type(frase, "Nova frase");
+    expect(
+      screen.getByText("2 palavras · recomendado até 25"),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Alterações não publicadas")).toBeInTheDocument();
+  });
 });
