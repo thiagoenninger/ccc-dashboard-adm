@@ -11,12 +11,13 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "placeholders": "node scripts/gerar-placeholders.mjs"
   },
   "dependencies": {
     "@fontsource/archivo": "^5.3.1",
     "@fontsource/archivo-narrow": "^5.3.1",
-    "espaco-expositivo": "github:thiagoenninger/ccc-espaco-expositivo#v1.1.0",
+    "espaco-expositivo": "git+https://github.com/thiagoenninger/ccc-espaco-expositivo.git#v1.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router": "^8.5.4"

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f6f78"/><stop offset="0.6" stop-color="#22343a"/><stop offset="1" stop-color="#0f1719"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#c)"/>
+  <polygon points="0,1000 0,592 80,500 160,523 240,512 320,605 400,499 480,591 560,567 640,588 720,520 800,554 800,1000" fill="#22343a" opacity="0.55"/>
+  <polygon points="0,1000 0,710 80,699 160,609 240,696 320,717 400,679 480,704 560,615 640,686 720,665 800,683 800,1000" fill="#22343a" opacity="0.75"/>
+  <polygon points="0,1000 0,800 80,750 160,731 240,829 320,767 400,808 480,826 560,768 640,725 720,838 800,801 800,1000" fill="#0f1719" opacity="0.9500000000000001"/>
+  <text x="40" y="960" font-family="Arial, sans-serif" font-size="26" fill="#f1efe8" fill-opacity="0.55">vila-parisi-1982 · demonstração</text>
+</svg>

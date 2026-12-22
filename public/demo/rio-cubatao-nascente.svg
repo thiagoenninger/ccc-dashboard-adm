@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a46a"/><stop offset="0.6" stop-color="#6b4f33"/><stop offset="1" stop-color="#1f1a14"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#c)"/>
+  <polygon points="0,1000 0,582 80,539 160,572 240,580 320,498 400,604 480,584 560,600 640,515 720,524 800,534 800,1000" fill="#6b4f33" opacity="0.55"/>
+  <polygon points="0,1000 0,707 80,681 160,702 240,648 320,644 400,693 480,618 560,694 640,667 720,669 800,639 800,1000" fill="#6b4f33" opacity="0.75"/>
+  <polygon points="0,1000 0,794 80,729 160,772 240,764 320,729 400,780 480,747 560,838 640,835 720,793 800,748 800,1000" fill="#1f1a14" opacity="0.9500000000000001"/>
+  <text x="40" y="960" font-family="Arial, sans-serif" font-size="26" fill="#f1efe8" fill-opacity="0.55">rio-cubatao-nascente · demonstração</text>
+</svg>

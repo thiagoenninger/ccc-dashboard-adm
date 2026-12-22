@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a39a8b"/><stop offset="0.6" stop-color="#4d473d"/><stop offset="1" stop-color="#1b1915"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#c)"/>
+  <polygon points="0,1000 0,597 80,600 160,498 240,537 320,599 400,507 480,534 560,550 640,565 720,518 800,504 800,1000" fill="#4d473d" opacity="0.55"/>
+  <polygon points="0,1000 0,712 80,647 160,622 240,660 320,634 400,612 480,687 560,636 640,636 720,604 800,705 800,1000" fill="#4d473d" opacity="0.75"/>
+  <polygon points="0,1000 0,743 80,820 160,770 240,742 320,786 400,762 480,805 560,792 640,730 720,741 800,768 800,1000" fill="#1b1915" opacity="0.9500000000000001"/>
+  <text x="40" y="960" font-family="Arial, sans-serif" font-size="26" fill="#f1efe8" fill-opacity="0.55">bloco-centro-1968 · demonstração</text>
+</svg>

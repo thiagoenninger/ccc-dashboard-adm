@@ -1,7 +1,7 @@
 import { Navigate } from "react-router";
 import { FolhaComponentes } from "./dev/FolhaComponentes";
 import { FolhaTokens } from "./dev/FolhaTokens";
-import { AppLayout } from "./layout/AppLayout/AppLayout";
+import { AppShell } from "./layout/AppShell";
 import { ArchivePage } from "./pages/Archive/ArchivePage";
 import { CurrentRedirect } from "./pages/Current/CurrentRedirect";
 import { EditorPage } from "./pages/Editor/EditorPage";
@@ -30,7 +30,6 @@ const rotasDev = import.meta.env.DEV
     ]
   : [];
 
-/** Árvore de rotas (plano, seção 3.6). Usada pelo app e pelos testes. */
 export function criarRotas() {
   return [
     { path: "/entrar", element: <LoginPage />, handle: { titulo: "Entrar" } },
@@ -43,7 +42,7 @@ export function criarRotas() {
       path: "/",
       element: (
         <RequireAuth>
-          <AppLayout />
+          <AppShell />
         </RequireAuth>
       ),
       errorElement: <RouteError />,

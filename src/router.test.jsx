@@ -1,14 +1,9 @@
-import { render, screen } from "@testing-library/react";
+import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { createMemoryRouter, RouterProvider } from "react-router";
 import { describe, expect, it } from "vitest";
-import { criarRotas } from "./router";
+import { renderApp } from "./test/renderWithProviders";
 
-function abrir(rota) {
-  const router = createMemoryRouter(criarRotas(), { initialEntries: [rota] });
-  render(<RouterProvider router={router} />);
-  return router;
-}
+const abrir = (rota) => renderApp(rota).router;
 
 describe("rotas", () => {
   it("a raiz leva para Em cartaz", () => {
@@ -36,6 +31,25 @@ describe("rotas", () => {
       "aria-current",
       "page",
     );
+  });
+
+  it("a barra lateral mostra contagens, painel principal e usuário", async () => {
+    abrir("/programadas");
+    expect(
+      await screen.findByRole("link", { name: /Programadas.*2 exposições/ }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: /Arquivo.*8 exposições/ }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: /Biblioteca de mídia.*19 arquivos/ }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: /Painéis.*2 painéis/ }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Painel · Sala 01")).toBeInTheDocument();
+    expect(screen.getByText("Online")).toBeInTheDocument();
+    expect(screen.getByText("Ana Souza")).toBeInTheDocument();
   });
 
   it("rota inexistente mostra página não encontrada", () => {

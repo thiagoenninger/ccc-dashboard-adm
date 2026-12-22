@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a8f96"/><stop offset="0.6" stop-color="#3b3d40"/><stop offset="1" stop-color="#171717"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#c)"/>
+  <polygon points="0,1000 0,558 80,518 160,575 240,571 320,530 400,566 480,506 560,562 640,514 720,535 800,544 800,1000" fill="#3b3d40" opacity="0.55"/>
+  <polygon points="0,1000 0,697 80,697 160,636 240,708 320,701 400,667 480,705 560,709 640,678 720,618 800,650 800,1000" fill="#3b3d40" opacity="0.75"/>
+  <polygon points="0,1000 0,839 80,737 160,814 240,839 320,753 400,771 480,729 560,835 640,811 720,799 800,794 800,1000" fill="#171717" opacity="0.9500000000000001"/>
+  <text x="40" y="960" font-family="Arial, sans-serif" font-size="26" fill="#f1efe8" fill-opacity="0.55">refinaria-turno-1971 · demonstração</text>
+</svg>

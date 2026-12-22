@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8a5a"/><stop offset="0.6" stop-color="#2f3f24"/><stop offset="1" stop-color="#111710"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#c)"/>
+  <polygon points="0,1000 0,573 80,579 160,501 240,528 320,511 400,589 480,577 560,513 640,563 720,528 800,514 800,1000" fill="#2f3f24" opacity="0.55"/>
+  <polygon points="0,1000 0,703 80,663 160,676 240,720 320,691 400,707 480,653 560,652 640,647 720,672 800,716 800,1000" fill="#2f3f24" opacity="0.75"/>
+  <polygon points="0,1000 0,788 80,828 160,812 240,818 320,811 400,752 480,788 560,789 640,825 720,747 800,814 800,1000" fill="#111710" opacity="0.9500000000000001"/>
+  <text x="40" y="960" font-family="Arial, sans-serif" font-size="26" fill="#f1efe8" fill-opacity="0.55">mata-atlantica-2019 · demonstração</text>
+</svg>

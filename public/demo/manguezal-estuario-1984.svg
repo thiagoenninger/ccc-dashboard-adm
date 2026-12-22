@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f6f78"/><stop offset="0.6" stop-color="#22343a"/><stop offset="1" stop-color="#0f1719"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#c)"/>
+  <polygon points="0,1000 0,563 80,498 160,550 240,597 320,524 400,574 480,570 560,546 640,610 720,533 800,494 800,1000" fill="#22343a" opacity="0.55"/>
+  <polygon points="0,1000 0,699 80,645 160,649 240,672 320,618 400,600 480,687 560,610 640,628 720,676 800,672 800,1000" fill="#22343a" opacity="0.75"/>
+  <polygon points="0,1000 0,782 80,807 160,733 240,752 320,772 400,725 480,829 560,740 640,816 720,822 800,761 800,1000" fill="#0f1719" opacity="0.9500000000000001"/>
+  <text x="40" y="960" font-family="Arial, sans-serif" font-size="26" fill="#f1efe8" fill-opacity="0.55">manguezal-estuario-1984 · demonstração</text>
+</svg>
